@@ -80,6 +80,16 @@
           backdrop-filter: blur(12px);
           -webkit-backdrop-filter: blur(12px);
         }
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+        .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+        .safe-area-pb {
+          padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
         
         @keyframes pulse-node {
           0% { opacity: 0.8; }
