@@ -1,0 +1,5 @@
+{
+  "name": "Behind The Screen",
+  "description": "A production-grade educational tool that visualizes the real-time journey of backend requests across services, databases, and authentication layers.",
+  "requestFramePermissions": []
+}
